@@ -11,10 +11,10 @@ sudo docker run -d --network host -v "$(pwd)"/public_html:/var/www/html --name p
 This creates a named container and attaches it to the ***bridge network*** and allows for ***port forward mapping*** from the ***host*** to the ***Container***.
 
 ```bash
-sudo docker run -d --network bridge -p 8082:80/tcp -v "$(pwd)"/public_html:/var/www/html --name php-5-6-web-server php-5-6-web-server
+sudo docker run -d --network bridge -p 8080:80/tcp -v "$(pwd)"/public_html:/var/www/html --name php-5-6-web-server php-5-6-web-server
 ```
 
-# N.B.
+# Notes
 
 - Using `-v "$(pwd)"/public_html:/var/www/html`
 
