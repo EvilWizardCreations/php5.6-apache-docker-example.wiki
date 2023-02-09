@@ -1,10 +1,11 @@
-# PHP 5.6 & Apache Dockerfile Example
+# PHP 5.6 & Apache Dockerfile
 
-A base PHP 5.6 Apache 2 image[^docker_pull_cmd_note] for demonstrating legacy projects available at [EWC Docker Hub](https://hub.docker.com/r/ewc2020/web).
+A base PHP 5.6 Apache 2 image for demonstrating legacy projects available at [EWC Docker Hub](https://hub.docker.com/r/ewc2020/web).
+Use `docker pull ewc2020/web:php-5.6-apache` to get a copy of the image.
 
 An older version of ***PHP*** that some older codebase sites would require as an environment to run in.
 
-Other Packages Included:
+## Other Packages Included
 
 - Node
 - Composer
@@ -19,7 +20,7 @@ Other Packages Included:
 - npm i npm@latest -g
 - yaml-1.3.0
 
-PHP Extensions:
+### PHP Extensions:
 
 - gettext 
 - mysqli 
