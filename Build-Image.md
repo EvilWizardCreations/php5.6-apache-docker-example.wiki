@@ -5,7 +5,7 @@ Build the ***Docker Image*** without using ***cached*** versions of previous ima
 sudo docker build -f php-5-6-apache.Dockerfile --target php-5-6-build --no-cache -t php-5-6-web-server:latest .
 ```
 
-**N.B.**
+## N.B.
 
 - Using `-f php-5-6-apache.Dockerfile`
 
