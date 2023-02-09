@@ -13,6 +13,4 @@ sudo docker build -f php-5-6-apache.Dockerfile --target php-5-6-build --no-cache
 
 - Using `--target php-5-6-build`
 
-    To select the ***build target stage***[^multi_stage_builds_note] from the *Dockerfile*.
-
-[^multi_stage_builds_note]: Used mostly in ***Multi Stage*** image builds.
+    To select the ***build target stage*** from the *Dockerfile*, used mostly in ***Multi Stage*** image builds.
