@@ -20,6 +20,8 @@ sudo docker build \
     .
 ```
 
+### Notes
+
 - Using `-f php-5-6-apache.Dockerfile`
 
     To specify `php-5-6-apache.Dockerfile` as the *filename* to ***build*** otherwise it is expected to be named just `Dockerfile`.
