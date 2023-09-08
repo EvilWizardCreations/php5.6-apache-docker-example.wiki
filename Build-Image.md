@@ -1,6 +1,5 @@
-# No Cache
-
 Build the ***Docker Image*** without using ***cached*** versions of previous image build stages.
+
 ## Helper Script
 
 A helper script is available with the repo to force recreate the build & use the `docker-compose.yaml` file which reads the `.env` file.
@@ -9,7 +8,7 @@ A helper script is available with the repo to force recreate the build & use the
 ./build-web.sh
 ```
 
-### The long Way
+## The long Way
 
 ```bash
 sudo docker build \
@@ -20,8 +19,6 @@ sudo docker build \
     -t php-5-6-web-server:latest \
     .
 ```
-
-#### Notes
 
 - Using `-f php-5-6-apache.Dockerfile`
 
