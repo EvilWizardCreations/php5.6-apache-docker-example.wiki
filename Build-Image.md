@@ -1,13 +1,5 @@
 Build the ***Docker Image*** without using ***cached*** versions of previous image build stages.
 
-## Helper Script
-
-A helper script is available with the repo to force recreate the build & use the `docker-compose.yaml` file which reads the `.env` file.
-
-```bash
-./build-web.sh
-```
-
 ## The long Way
 
 ```bash
