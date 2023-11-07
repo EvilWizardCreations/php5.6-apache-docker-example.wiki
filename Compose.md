@@ -2,10 +2,10 @@ A `docker-compose` configuration file is included to simplify the build & deploy
 
 ## Build - No Cache
 
-This is only necessary when completely rebuilding the image to make sure all parts of the `php-5-6-web-server` ***container/service*** are rebuilt for the image.
+This is only necessary when completely rebuilding the image to make sure all parts of the `php-5-6-apache` ***container/service*** are rebuilt for the image.
 
 ```bash
-sudo docker-compose -f ./docker-compose-build.yaml build --no-cache php-5-6-web-server
+sudo docker-compose -f ./docker-compose-build.yaml build --no-cache php-5-6-apache
 ```
 
 ## Build & Up
