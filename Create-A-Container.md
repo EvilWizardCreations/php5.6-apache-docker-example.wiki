@@ -7,8 +7,8 @@ sudo docker run \
     -d \
     --network host \
     -v "$(pwd)"/public_html:/var/www/html \
-    --name php-5-6-web-server \
-    php-5-6-web-server:latest
+    --name php-5-6-apache \
+    php-5-6-apache:latest
 ```
 
 ### Notes
@@ -25,11 +25,11 @@ sudo docker run \
 
     To ***Volume Mount*** the folder `public_html` from the current folder to `/var/www/html` on the ***running*** container. It is where ***Apache*** serves the content from & allows for *realtime* change updates.
 
-- Using `--name php-5-6-web-server`
+- Using `--name php-5-6-apache`
 
     To name the ***Container*** being created.
 
-- Using `php-5-6-web-server:latest`
+- Using `php-5-6-apache:latest`
 
     To specify the docker image to create the container from.
 
@@ -43,8 +43,8 @@ sudo docker run \
     --network bridge \
     -p 8080:80/tcp \
     -v "$(pwd)"/public_html:/var/www/html \
-    --name php-5-6-web-server \
-    php-5-6-web-server:latest
+    --name php-5-6-apache \
+    php-5-6-apache:latest
 ```
 
 ### Notes
@@ -65,10 +65,10 @@ sudo docker run \
 
     To ***Volume Mount*** the folder `public_html` from the current folder to `/var/www/html` on the ***running*** container. It is where ***Apache*** serves the content from & allows for *realtime* change updates.
 
-- Using `--name php-5-6-web-server`
+- Using `--name php-5-6-apache`
 
     To name the ***Container*** being created.
 
-- Using `php-5-6-web-server:latest`
+- Using `php-5-6-apache:latest`
 
     To specify the docker image to create the container from.
