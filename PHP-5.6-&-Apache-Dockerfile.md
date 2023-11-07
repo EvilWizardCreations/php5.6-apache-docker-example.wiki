@@ -4,7 +4,7 @@ Use `docker pull ewc2020/web:php-5.6-apache-latest` to get a copy of the image.
 
 An older version of ***PHP*** that some older codebase sites would require as an environment to run in.
 
-# Other Packages Included
+## Other Packages Included
 
 - Node v8.x
 - Composer v1.7.1
